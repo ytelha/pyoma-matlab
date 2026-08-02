@@ -1,0 +1,33 @@
+# ---------------------------------------------------------------------------
+# pyoma-matlab
+# ---------------------------------------------------------------------------
+
+# MATLAB / Simulink generated artefacts
+*.asv
+*.m~
+*.autosave
+*.slxc
+*.mex*
+slprj/
+sccprj/
+codegen/
+helpsearch*/
+octave-workspace
+*.mlappinstall
+*.mltbx
+
+# Simulink Project / cache
+resources/project/
+.SimulinkProject/
+
+# Measurement data and identification output
+*.mat
+!tests/**/*.mat
+results/
+output/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

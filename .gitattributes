@@ -1,0 +1,19 @@
+# Normalise text to LF in the repository; Git restores native endings on
+# checkout. MATLAB reads either, so this only keeps diffs clean.
+* text=auto
+
+*.m     text
+*.md    text
+
+# MATLAB / Simulink binaries — never diff or convert these
+*.slx   binary
+*.slxc  binary
+*.mdl   binary
+*.mat   binary
+*.mlx   binary
+*.mexw64 binary
+*.mexa64 binary
+*.fig   binary
+*.prj   binary
+*.png   binary
+*.pdf   binary
