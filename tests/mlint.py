@@ -8,7 +8,7 @@ package, which are the errors most likely to survive a port.
 import re, sys, os, glob
 from collections import defaultdict
 
-ROOT = '/sessions/peaceful-intelligent-allen/mnt/pyOMA/matlab'
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 OPENERS = {'function', 'if', 'for', 'while', 'switch', 'try',
            'parfor', 'classdef', 'properties', 'methods', 'events',
@@ -167,6 +167,8 @@ def check_references(defined):
 
 def main():
     files = sorted(glob.glob(os.path.join(ROOT, '**', '*.m'), recursive=True))
+    if not files:
+        sys.exit(f'No MATLAB files found under {ROOT}')
     print(f'Checking {len(files)} MATLAB files under {ROOT}\n')
 
     total = 0

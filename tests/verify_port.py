@@ -6,8 +6,7 @@ Strategy: transliterate the MATLAB source line-by-line into NumPy (converting
 same synthetic data. Any discrepancy is an error introduced by the port, not
 by the language.
 """
-import sys, os
-sys.path.insert(0, '/sessions/peaceful-intelligent-allen/mnt/pyOMA')
+import sys
 import numpy as np
 import scipy.linalg
 import logging

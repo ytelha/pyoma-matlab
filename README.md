@@ -8,6 +8,8 @@ frequencies, damping ratios and mode shapes — from **output-only** ambient
 vibration measurements, without knowing the excitation. It is the standard
 approach for large civil structures where artificial excitation is impractical.
 
+In a simulation of a six-storey frame, the Python verification harness recovered **all six natural frequencies within 0.56%** of their analytical values using 300 seconds of vibration data at 100 Hz with 2% measurement noise. The report lists each identified frequency alongside its reference. [Per-mode results](docs/verification.md) · [Verification code](tests/verify_port.py)
+
 This port covers the core pipeline: signal pre-processing, five identification
 methods, stabilization diagrams with automatic mode selection, and mode-shape
 post-processing — plus a Simulink layer that pyOMA has no equivalent of:
@@ -31,7 +33,7 @@ a structural plant simulator and streaming, real-time modal identification.
 ## Install
 
 ```matlab
-addpath(genpath('/path/to/pyOMA/matlab'));
+addpath(genpath(pwd));                    % from the repository root
 savepath                                  % optional, to persist
 ```
 

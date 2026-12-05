@@ -15,7 +15,7 @@ The second is what a structural health monitoring installation actually does.
 ## Quick start
 
 ```matlab
-addpath(genpath('/path/to/pyOMA/matlab'));
+addpath(genpath(pwd));  % run from the pyoma-matlab repository root
 
 omaBuildLibrary();                    % writes omalib.slx (once)
 
@@ -268,7 +268,7 @@ online estimates. If it doesn't, the streaming buffer is wrong.
 ## Troubleshooting
 
 **"Undefined function 'omaStructureSFcn'"** — the `simulink/` folder isn't on
-the path. `addpath(genpath('.../matlab'))`.
+the path. `addpath(genpath(pwd))`.
 
 **Blocks appear but error on start** — the model workspace lost its variables.
 Re-run the builder, or assign them yourself via

@@ -3,7 +3,7 @@
 ## Install
 
 ```matlab
-addpath(genpath('/path/to/pyOMA/matlab'));
+addpath(genpath(pwd));  % run from the pyoma-matlab repository root
 ```
 
 Verify:

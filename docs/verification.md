@@ -186,16 +186,16 @@ rigorous — it would be testing the random seed, not the code.
 
 ```bash
 # Python cross-validation (needs numpy, scipy and the pyOMA repo)
-cd matlab/tests
-python3 verify_port.py
+# From the port repository root with upstream pyOMA installed
+python3 tests/verify_port.py
 
 # structural check
-python3 mlint.py
+python3 tests/mlint.py
 ```
 
 ```matlab
 % MATLAB suite
-addpath(genpath('matlab'));
+addpath(genpath(pwd));  % from the port repository root
 runAllTests
 ```
 
